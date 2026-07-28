@@ -1,0 +1,10 @@
+{
+  "status": "completed",
+  "processed_pages": 173,
+  "total_pages": 173,
+  "percent": 100.0,
+  "tables_detected": 173,
+  "draft_rules_detected": 1058,
+  "message": "PDF 文本与表格解析完成",
+  "updated_at": 1785121937.3709743
+}

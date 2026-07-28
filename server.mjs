@@ -27,7 +27,8 @@ try {
   if (error?.code !== "ENOENT") throw error;
 }
 const htmlPath = path.join(projectDir, "greenloan-demo.html");
-const port = Number(process.env.GREENLENS_PORT || 4178);
+const port = Number(process.env.PORT || process.env.GREENLENS_PORT || 4178);
+const host = process.env.HOST || "0.0.0.0";
 
 function sendJson(response, statusCode, value) {
   response.writeHead(statusCode, {
@@ -266,10 +267,10 @@ const server = createServer(async (request, response) => {
   });
 });
 
-server.listen(port, "127.0.0.1", () => {
+server.listen(port, host, () => {
   const recognition = getRecognitionHealth();
-  console.log(`GreenLens backend: http://127.0.0.1:${port}`);
-  console.log(`Health check: http://127.0.0.1:${port}/api/health`);
+  console.log(`GreenLens backend listening on ${host}:${port}`);
+  console.log(`Health check: /api/health`);
   console.log(`Recognition mode: ${recognition.mode}`);
   if (recognition.mode === "deepseek") {
     console.log(`Model: ${recognition.model}`);

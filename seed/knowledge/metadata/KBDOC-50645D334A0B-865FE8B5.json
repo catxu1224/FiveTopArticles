@@ -1,0 +1,37 @@
+{
+  "document_id": "KBDOC-50645D334A0B-865FE8B5",
+  "name": "绿色金融支持项目目录（2025年版）.pdf",
+  "content_type": "application/pdf",
+  "size_bytes": 1092932,
+  "sha256": "50645d334a0b6d1ab8fc1c9a285aace66dff4ad971d022882772cbf67ca4cc88",
+  "source": "本次上传",
+  "document_type": "绿色金融支持项目目录",
+  "version": "解析草稿",
+  "status": "待复核",
+  "parsing_status": "completed",
+  "uploaded_at": "2026-07-27T01:58:38.384Z",
+  "parsed_at": "2026-07-27T03:12:17.885Z",
+  "parse_summary": {
+    "page_count": 173,
+    "parsed_page_count": 173,
+    "character_count": 123430,
+    "table_count": 173,
+    "table_row_count": 1121,
+    "draft_rule_count": 1058,
+    "unique_category_count": 271,
+    "industry_mapping_count": 931,
+    "low_confidence_rule_count": 0,
+    "ocr_required_page_count": 0,
+    "ocr_required_pages": [],
+    "failed_page_count": 0,
+    "failed_pages": []
+  },
+  "parser": {
+    "name": "GreenLens PDF Table Parser",
+    "version": "1.0.0",
+    "text_engine": "pdfplumber",
+    "metadata_engine": "pypdf",
+    "ocr_engine": null
+  },
+  "error": null
+}

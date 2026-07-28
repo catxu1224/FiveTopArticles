@@ -1,0 +1,11 @@
+.git
+.env*
+!.env.example
+node_modules
+.next
+.vinext
+dist
+outputs
+work
+data
+*.log
